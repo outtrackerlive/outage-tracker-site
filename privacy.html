@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy Policy for UK Outage Tracker LIVE (@OutTrackerLive) and the Outage Tracker Bot: what YouTube data is collected, how it is used, retention, deletion and Limited Use.">
+<title>Privacy Policy — UK Outage Tracker LIVE / Outage Tracker Bot</title>
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.65;max-width:860px;margin:0 auto;padding:32px 20px 64px;color:#14202e;background:#fff}a{color:#0b6e99}h1{line-height:1.15}table{border-collapse:collapse;width:100%}th,td{border:1px solid #d7e0ea;padding:10px 12px;text-align:left;vertical-align:top}th{background:#f4f7fb}nav a{margin-right:16px;font-weight:600}</style>
+</head>
+<body>
+<nav><a href="index.html">Home</a><a href="terms.html">Terms of Service</a></nav>
+<h1>Privacy Policy</h1>
+<p><strong>UK Outage Tracker LIVE (@OutTrackerLive) and the Outage Tracker Bot</strong><br>Last updated: 1 January 2027</p>
+
+<h2>1. Who we are</h2>
+<p>UK Outage Tracker LIVE (<a href="https://www.youtube.com/@OutTrackerLive">youtube.com/@OutTrackerLive</a>) is an independent live stream showing UK utility and service outages — power, gas, water, broadband, mobile and major services — on a live map, using open and public outage data feeds. The Outage Tracker Bot powers interactive games in the stream's YouTube live chat.</p>
+<p>We are <strong>not affiliated with, endorsed by, or acting on behalf of</strong> any utility provider, network operator, Google, or YouTube. Provider names appear in plain text for factual identification only.</p>
+<p>Contact for privacy and data requests: <a href="mailto:kingjqueenbdickson@gmail.com">kingjqueenbdickson@gmail.com</a></p>
+
+<h2>2. What YouTube data we collect and why</h2>
+<p>The Outage Tracker Bot only processes the live chat of our own channel's live stream, using the YouTube Data API v3. It reads live-chat messages so it can recognise game commands, and posts short replies (such as balance confirmations) as our own channel using authorised access granted by the channel owner. To run the games, it stores only the minimum data below:</p>
+<table>
+<tr><th>Data collected</th><th>Source</th><th>Purpose / how it is used</th></tr>
+<tr><td>YouTube display name</td><td>Your live-chat messages via the YouTube Data API</td><td>To show your name on the leaderboard, map pins and shoutouts, and in bot replies in chat</td></tr>
+<tr><td>YouTube channel ID</td><td>Your live-chat messages via the YouTube Data API</td><td>To recognise you between streams so your points balance, team choice and leaderboard place carry over</td></tr>
+<tr><td>Game commands you type</td><td>Commands such as £pin, £guess, £quiz, £north / £south, £balance, £top, £redeem, £help</td><td>To run the chat games, award Tracker Pounds points and keep a points ledger</td></tr>
+<tr><td>Pin town</td><td>A town name you voluntarily type with the £pin command</td><td>To place a temporary pin, labelled with your display name and town, on the on-stream map</td></tr>
+<tr><td>Team choice, points balance, ledger, streaks, redemptions and leaderboard history</td><td>Created by playing the games</td><td>North vs South seasons, leaderboards, Hall of Fame and in-stream perks</td></tr>
+</table>
+<p>Chat messages that are not game commands are read only to check whether they contain a command; they are not stored as a chat archive. Outage information shown on the map comes from public data feeds published by network operators and service providers; that outage data is not personal data about viewers.</p>
+
+<h2>3. How YouTube data is used — Limited Use</h2>
+<p>Our use of information received from YouTube APIs adheres to the <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">YouTube API Services Terms of Service</a> and the Google API Services User Data Policy, including the Limited Use requirements. In plain terms:</p>
+<ul>
+<li>YouTube data is used <strong>only</strong> to provide and improve the chat-game features described above, on our own channel's live stream, as visible to viewers.</li>
+<li>We do <strong>not</strong> sell YouTube data, share it with third parties for their own purposes, or use it for advertising, marketing, profiling, credit, lending, employment or surveillance.</li>
+<li>We do not use YouTube data to train generalised artificial-intelligence or machine-learning models.</li>
+<li>Human access to stored game data is limited to the channel owner, only for operating the stream and bot, fixing errors, preventing abuse, and responding to data requests.</li>
+<li>We do not scrape YouTube, download videos, collect data about other channels or their viewers, or use the YouTube API for analytics resale or anything outside running chat interaction on our own live stream.</li>
+</ul>
+<p>Google and YouTube process your chat messages under their own privacy policies when you use YouTube; this policy covers only the copy of game data the bot stores. Your use of YouTube is also governed by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>4. What we do not collect</h2>
+<ul>
+<li>No email addresses, real names, or account passwords from viewers.</li>
+<li>No precise location. A pin is only ever a town name you choose to type — please never type your home address, postcode, or other personal details in chat.</li>
+<li>No payment information. Tracker Pounds cannot be bought (see the <a href="terms.html">Terms of Service</a>).</li>
+<li>No sensitive personal data, and no data about other channels or their viewers.</li>
+</ul>
+
+<h2>5. How data is shown publicly</h2>
+<p>Game results are displayed on the stream overlay — for example the top-5 leaderboard, North vs South score, viewer pins, shoutouts and recent activity — and bot replies appear in live chat. Your YouTube display name and pin town may therefore be visible to anyone watching the stream or its replay. We do not publish the underlying database as a dataset.</p>
+
+<h2>6. Where data is stored and security</h2>
+<p>Game data is stored in a local SQLite database on equipment controlled by the channel owner. It is not uploaded to a public server. Access is limited to the channel owner for operating the stream and bot. API credentials are kept locally in environment configuration and are never published.</p>
+
+<h2>7. Retention — how long we keep data</h2>
+<ul>
+<li><strong>Map pins</strong> are temporary, expire from the on-stream map after about one hour, and can be refreshed by pinning again.</li>
+<li><strong>Points balances, team choice, ledger and leaderboard history</strong> are kept while you take part, so monthly seasons and the Hall of Fame work across streams. Balances reset at season rollover; ledger and Hall of Fame history are retained for game integrity.</li>
+<li>Viewers inactive for <strong>90 days or more</strong> may be archived, and archived records may then be deleted.</li>
+<li>You can ask for your data to be deleted at any time (see section 8). Deleting your record also deletes your points balance and leaderboard place.</li>
+</ul>
+
+<h2>8. Your choices, access and deletion</h2>
+<p>You can ask us to show you the game data we hold about you, correct it, or delete it. Email <a href="mailto:kingjqueenbdickson@gmail.com">kingjqueenbdickson@gmail.com</a> with your YouTube display name (and channel ID if you know it) so we can find your record, and tell us what you would like us to do. We will delete the stored record for that channel ID, including display name, pin town, team, balance and ledger entries, and confirm by reply. Never send us your password — we will never ask for one.</p>
+<p>Simply watching the stream without typing game commands means the bot stores nothing about you. If you type commands, you are choosing to take part in the games under this policy and the <a href="terms.html">Terms of Service</a>.</p>
+<p>You can also revoke the bot's authorised access to the channel owner's YouTube account at any time via Google Account permissions; revocation stops the bot posting replies.</p>
+
+<h2>9. Children</h2>
+<p>The stream and games are not directed at children under 13, and viewers must meet YouTube's minimum age requirements to use live chat.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If the bot starts collecting anything new, this page will be updated and the “last updated” date changed before the change takes effect.</p>
+
+<h2>11. Contact</h2>
+<ul>
+<li>Email: <a href="mailto:kingjqueenbdickson@gmail.com">kingjqueenbdickson@gmail.com</a></li>
+<li>YouTube: <a href="https://www.youtube.com/@OutTrackerLive">youtube.com/@OutTrackerLive</a></li>
+</ul>
+<p>For an actual outage or emergency, contact your provider — 999 in an emergency, 105 for power cuts, 0800 111 999 if you smell gas. We cannot report faults or send engineers.</p>
+</body>
+</html>
